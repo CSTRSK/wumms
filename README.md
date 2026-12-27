@@ -21,10 +21,9 @@ RTL), Speicherung im localStorage, kein Konto, kein Server.
 
 ## Hinweise
 
-- Gegenüber dem Original sind nur Konfigurationseinträge geändert: das `template id="aads-code"`
-  enthält den A-Ads-Banner (300×50, `data-aa="1581259"`), und `const SITE={…}` verweist auf
-  https://cstrsk.de/Impressum.html und https://cstrsk.de/Privacy%20Policy.html.
-  Wer das Spiel ohne Werbung betreibt, lässt das Template leer.
+- Dieser Stand ist unverändert aus dem Paket übernommen: das `template id="aads-code"` ist leer
+  und `const SITE={impressum:'',datenschutz:''}` enthält keine Linkziele. Für Werbung dort den
+  A-Ads-Banner (300×50) einsetzen, für Rechtstexte die beiden URLs eintragen.
 - Der Spielstand liegt im `localStorage` des Browsers, es gibt keine Kennung und keine
   Übertragung an einen Server.
 - Nach einem Update `const C='wumms-vN'` in `sw.js` hochzählen, sonst zeigen installierte

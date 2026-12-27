@@ -1,4 +1,4 @@
-const C='wumms-v1',A=['./','index.html','i18n.js','manifest.webmanifest','icon-192.png','icon-512.png',
+const C='wumms-v3',A=['./','index.html','i18n.js','manifest.webmanifest','icon-192.png','icon-512.png',
 'fonts/bangers-latin-400-normal.woff2','fonts/bangers-latin-ext-400-normal.woff2',
 ...['500','700','900'].flatMap(w=>['latin','latin-ext','cyrillic'].map(s=>`fonts/nunito-${s}-${w}-normal.woff2`))];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(A)).then(()=>self.skipWaiting()))});
