@@ -1001,7 +1001,7 @@ function showNew(){let ci=0;$('#mbox').innerHTML=`<h2 style="font-size:44px;colo
 
 /* ---------- Eingaben ---------- */
 const ACT={
- tab:v=>{view=v;sel=null;confirmSell=null;render()},
+ tab:v=>{view=v;sel=null;confirmSell=null;render();window.scrollTo({top:0,behavior:'instant'})},
  kick:()=>kick(),
  auto:()=>{S.lineup=autoLineup(us(),S.form);save();render()},
  buy:v=>{const p=S.market.find(x=>x.id===+v);if(!p)return;if(us().pl.length>=24)return toast('Kader voll (24). Erst jemanden verkaufen.');if(S.budget<p.price)return toast('Zu wenig Geld in der Kasse.');
