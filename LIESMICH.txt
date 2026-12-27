@@ -1,0 +1,26 @@
+WUMMS! Fußballmanager – Server-Paket
+=====================================
+
+Inhalt (alles in denselben Ordner laden, z. B. https://cstrsk.de/wumms/)
+- index.html            Das Spiel
+- i18n.js               Übersetzungen (14 Sprachen)
+- fonts/                Schriften (selbst gehostet, keine Verbindung zu Google)
+- manifest.webmanifest  App-Installation (PWA)
+- sw.js                 Offline-Modus (läuft nur über https)
+- icon-192.png, icon-512.png  App-Symbole
+
+1) Impressum und Datenschutz verlinken
+   index.html öffnen, nach "SERVER-KONFIGURATION" suchen und die URLs eintragen:
+     const SITE={impressum:'https://cstrsk.de/impressum',datenschutz:'https://cstrsk.de/datenschutz'};
+   Die Links erscheinen dann unten auf der Seite und in den Einstellungen.
+   In der Datenschutzerklärung A-ADS (Werbebanner) erwähnen. Rechtliche Texte bitte selbst prüfen.
+
+2) A-ADS-Banner 320x50 (in index.html nach "aads" suchen)
+   Variante A (empfohlen): Code aus dem A-ADS-Dashboard zwischen
+     <template id="aads-code"> und </template> einfügen.
+   Variante B: nur die ID bei data-aads-id="" eintragen.
+   Banner erscheint unter der Kopfleiste, im Live-Spiel ausgeblendet.
+
+3) Updates
+   Nach jedem Update in sw.js die Zeile const C='wumms-v1' hochzählen (v2, v3 ...),
+   sonst sehen installierte Apps noch die alte Version.
